@@ -4,7 +4,7 @@ metadata:
   name: n8n
   namespace: n8n
 spec:
-  replicas: 1
+  replicas: 0
   strategy:
     # RWO PVC on local-path: a rolling update would deadlock on the volume.
     type: Recreate
